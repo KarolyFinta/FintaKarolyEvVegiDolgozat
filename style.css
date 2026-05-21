@@ -53,6 +53,7 @@ nav li{
     margin-right: 10px;
     border: 1px solid rgb(77, 76, 76);
     list-style: none;
+    text-align: center;
 }
 nav li:hover{
     background-color: rgb(139, 177, 136);
@@ -69,8 +70,13 @@ nav a{
         display: grid;
         grid-template-columns: 1fr;
     }
-    li {
+    section {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    nav ul{
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
+
 }

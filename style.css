@@ -11,6 +11,9 @@ body {
     margin: 0;
     background-color: black;
 }
+header {
+    background-color: mintcream;
+}
 
 main {
     max-width: 1200px 80%;

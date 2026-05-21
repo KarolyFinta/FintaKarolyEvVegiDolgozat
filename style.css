@@ -1,14 +1,76 @@
 * {
     box-sizing: border-box;
+
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    color: white;
+    text-align: justify;
+    padding: 0;
+    margin: 0;
+    background-color: black;
 }
 
 main {
     max-width: 1200px 80%;
-    
+    background-color: gray;
+    margin: auto;
+    grid-template-columns: 1fr;
+    display: grid;
 }
 
 .tartalom {
     display: grid;
     grid-template-columns: 1fr 4fr;
+    
 }
 article {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 10px;
+}
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+img {
+    max-width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+nav {
+    background-color: darkblue;
+}
+nav li{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border: 1px solid rgb(77, 76, 76);
+    list-style: none;
+}
+nav li:hover{
+    background-color: rgb(139, 177, 136);
+    color: black;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media screen and (max-width:600px) {
+    .tartalom{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    li {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}

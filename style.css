@@ -16,7 +16,7 @@ header {
 }
 
 main {
-    max-width: 1200px 80%;
+    max-width: 1200px;
     background-color: gray;
     margin: auto;
     grid-template-columns: 1fr;

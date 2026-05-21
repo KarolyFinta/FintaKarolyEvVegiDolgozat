@@ -65,6 +65,10 @@ nav a{
     font-weight: bold;
 }
 
+footer {
+    text-align: center;
+}
+
 @media screen and (max-width:600px) {
     .tartalom{
         display: grid;
